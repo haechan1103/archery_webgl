@@ -1,0 +1,10 @@
+{
+  "id": "com.archeryi.unitywebgl.offline",
+  "version": "1.0.0",
+  "type": "web",
+  "main": "index.html",
+  "title": "Unity WebGL (Packaged)",
+  "bgColor": "#000000",
+  "vendor": "ARCHERY",
+  "supportTouchMode": "full"
+}
